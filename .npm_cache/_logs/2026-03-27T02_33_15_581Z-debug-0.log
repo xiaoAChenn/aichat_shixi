@@ -1,0 +1,401 @@
+0 verbose cli D:\develop\nodejs\node.exe D:\develop\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.8.1
+2 info using node@v20.16.0
+3 silly config load:file:D:\develop\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\cursorprogream\backend\.npmrc
+5 silly config load:file:C:\Users\37309\.npmrc
+6 silly config load:file:D:\develop\nodejs\node_global\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install" "--cache" "d:\\cursorprogream\\.npm_cache"
+9 verbose logfile logs-max:10 dir:d:\cursorprogream\.npm_cache\_logs\2026-03-27T02_33_15_581Z-
+10 verbose logfile d:\cursorprogream\.npm_cache\_logs\2026-03-27T02_33_15_581Z-debug-0.log
+11 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+12 silly logfile done cleaning log files
+13 silly idealTree buildDeps
+14 silly fetch manifest bcryptjs@^2.4.3
+15 silly packumentCache full:https://registry.npmmirror.com/bcryptjs cache-miss
+16 http fetch GET 200 https://registry.npmmirror.com/bcryptjs 321ms (cache miss)
+17 silly packumentCache full:https://registry.npmmirror.com/bcryptjs set size:13211 disposed:false
+18 silly fetch manifest jsonwebtoken@^9.0.2
+19 silly packumentCache full:https://registry.npmmirror.com/jsonwebtoken cache-miss
+20 http fetch GET 200 https://registry.npmmirror.com/jsonwebtoken 197ms (cache miss)
+21 silly packumentCache full:https://registry.npmmirror.com/jsonwebtoken set size:31162 disposed:false
+22 silly fetch manifest @types/bcryptjs@^2.4.6
+23 silly packumentCache full:https://registry.npmmirror.com/@types%2fbcryptjs cache-miss
+24 http fetch GET 200 https://registry.npmmirror.com/@types%2fbcryptjs 233ms (cache miss)
+25 silly packumentCache full:https://registry.npmmirror.com/@types%2fbcryptjs set size:6625 disposed:false
+26 silly fetch manifest @types/jsonwebtoken@^9.0.7
+27 silly packumentCache full:https://registry.npmmirror.com/@types%2fjsonwebtoken cache-miss
+28 http fetch GET 200 https://registry.npmmirror.com/@types%2fjsonwebtoken 199ms (cache miss)
+29 silly packumentCache full:https://registry.npmmirror.com/@types%2fjsonwebtoken set size:23436 disposed:false
+30 silly placeDep ROOT @types/bcryptjs@2.4.6 OK for: ai-chat-backend@1.0.0 want: ^2.4.6
+31 silly placeDep ROOT @types/jsonwebtoken@9.0.10 OK for: ai-chat-backend@1.0.0 want: ^9.0.7
+32 silly placeDep ROOT bcryptjs@2.4.3 OK for: ai-chat-backend@1.0.0 want: ^2.4.3
+33 silly placeDep ROOT jsonwebtoken@9.0.3 OK for: ai-chat-backend@1.0.0 want: ^9.0.2
+34 silly fetch manifest @types/ms@*
+35 silly packumentCache full:https://registry.npmmirror.com/@types%2fms cache-miss
+36 silly fetch manifest jws@^4.0.1
+37 silly packumentCache full:https://registry.npmmirror.com/jws cache-miss
+38 silly fetch manifest lodash.includes@^4.3.0
+39 silly packumentCache full:https://registry.npmmirror.com/lodash.includes cache-miss
+40 silly fetch manifest lodash.isboolean@^3.0.3
+41 silly packumentCache full:https://registry.npmmirror.com/lodash.isboolean cache-miss
+42 silly fetch manifest lodash.isinteger@^4.0.4
+43 silly packumentCache full:https://registry.npmmirror.com/lodash.isinteger cache-miss
+44 silly fetch manifest lodash.isnumber@^3.0.3
+45 silly packumentCache full:https://registry.npmmirror.com/lodash.isnumber cache-miss
+46 silly fetch manifest lodash.isplainobject@^4.0.6
+47 silly packumentCache full:https://registry.npmmirror.com/lodash.isplainobject cache-miss
+48 silly fetch manifest lodash.isstring@^4.0.1
+49 silly packumentCache full:https://registry.npmmirror.com/lodash.isstring cache-miss
+50 silly fetch manifest lodash.once@^4.0.0
+51 silly packumentCache full:https://registry.npmmirror.com/lodash.once cache-miss
+52 silly fetch manifest ms@^2.1.1
+53 silly packumentCache full:https://registry.npmmirror.com/ms cache-miss
+54 silly fetch manifest semver@^7.5.4
+55 silly packumentCache full:https://registry.npmmirror.com/semver cache-miss
+56 http fetch GET 200 https://registry.npmmirror.com/@types%2fms 73ms (cache miss)
+57 silly packumentCache full:https://registry.npmmirror.com/@types%2fms set size:6494 disposed:false
+58 http fetch GET 200 https://registry.npmmirror.com/lodash.isboolean 113ms (cache miss)
+59 silly packumentCache full:https://registry.npmmirror.com/lodash.isboolean set size:3789 disposed:false
+60 http fetch GET 200 https://registry.npmmirror.com/lodash.includes 118ms (cache miss)
+61 silly packumentCache full:https://registry.npmmirror.com/lodash.includes set size:4421 disposed:false
+62 http fetch GET 200 https://registry.npmmirror.com/lodash.once 120ms (cache miss)
+63 silly packumentCache full:https://registry.npmmirror.com/lodash.once set size:4166 disposed:false
+64 http fetch GET 200 https://registry.npmmirror.com/lodash.isstring 123ms (cache miss)
+65 silly packumentCache full:https://registry.npmmirror.com/lodash.isstring set size:3794 disposed:false
+66 http fetch GET 200 https://registry.npmmirror.com/lodash.isplainobject 124ms (cache miss)
+67 silly packumentCache full:https://registry.npmmirror.com/lodash.isplainobject set size:5924 disposed:false
+68 http fetch GET 200 https://registry.npmmirror.com/ms 125ms (cache revalidated)
+69 silly packumentCache full:https://registry.npmmirror.com/ms set size:126047 disposed:false
+70 http fetch GET 200 https://registry.npmmirror.com/semver 128ms (cache revalidated)
+71 silly packumentCache full:https://registry.npmmirror.com/semver set size:204424 disposed:false
+72 http fetch GET 200 https://registry.npmmirror.com/lodash.isinteger 228ms (cache miss)
+73 silly packumentCache full:https://registry.npmmirror.com/lodash.isinteger set size:2271 disposed:false
+74 http fetch GET 200 https://registry.npmmirror.com/jws 232ms (cache miss)
+75 silly packumentCache full:https://registry.npmmirror.com/jws set size:9865 disposed:false
+76 http fetch GET 200 https://registry.npmmirror.com/lodash.isnumber 255ms (cache miss)
+77 silly packumentCache full:https://registry.npmmirror.com/lodash.isnumber set size:3784 disposed:false
+78 silly placeDep ROOT @types/ms@2.1.0 OK for: @types/jsonwebtoken@9.0.10 want: *
+79 silly placeDep ROOT jws@4.0.1 OK for: jsonwebtoken@9.0.3 want: ^4.0.1
+80 silly placeDep ROOT lodash.includes@4.3.0 OK for: jsonwebtoken@9.0.3 want: ^4.3.0
+81 silly placeDep ROOT lodash.isboolean@3.0.3 OK for: jsonwebtoken@9.0.3 want: ^3.0.3
+82 silly placeDep ROOT lodash.isinteger@4.0.4 OK for: jsonwebtoken@9.0.3 want: ^4.0.4
+83 silly placeDep ROOT lodash.isnumber@3.0.3 OK for: jsonwebtoken@9.0.3 want: ^3.0.3
+84 silly placeDep ROOT lodash.isplainobject@4.0.6 OK for: jsonwebtoken@9.0.3 want: ^4.0.6
+85 silly placeDep ROOT lodash.isstring@4.0.1 OK for: jsonwebtoken@9.0.3 want: ^4.0.1
+86 silly placeDep ROOT lodash.once@4.1.1 OK for: jsonwebtoken@9.0.3 want: ^4.0.0
+87 silly placeDep node_modules/jsonwebtoken ms@2.1.3 OK for: jsonwebtoken@9.0.3 want: ^2.1.1
+88 silly placeDep ROOT semver@7.7.4 OK for: jsonwebtoken@9.0.3 want: ^7.5.4
+89 silly fetch manifest jwa@^2.0.1
+90 silly packumentCache full:https://registry.npmmirror.com/jwa cache-miss
+91 http fetch GET 200 https://registry.npmmirror.com/jwa 66ms (cache miss)
+92 silly packumentCache full:https://registry.npmmirror.com/jwa set size:9223 disposed:false
+93 silly placeDep ROOT jwa@2.0.1 OK for: jws@4.0.1 want: ^2.0.1
+94 silly fetch manifest ecdsa-sig-formatter@1.0.11
+95 silly packumentCache full:https://registry.npmmirror.com/ecdsa-sig-formatter cache-miss
+96 silly fetch manifest buffer-equal-constant-time@^1.0.1
+97 silly packumentCache full:https://registry.npmmirror.com/buffer-equal-constant-time cache-miss
+98 http fetch GET 200 https://registry.npmmirror.com/ecdsa-sig-formatter 66ms (cache miss)
+99 silly packumentCache full:https://registry.npmmirror.com/ecdsa-sig-formatter set size:4523 disposed:false
+100 http fetch GET 200 https://registry.npmmirror.com/buffer-equal-constant-time 71ms (cache miss)
+101 silly packumentCache full:https://registry.npmmirror.com/buffer-equal-constant-time set size:1483 disposed:false
+102 silly placeDep ROOT buffer-equal-constant-time@1.0.1 OK for: jwa@2.0.1 want: ^1.0.1
+103 silly placeDep ROOT ecdsa-sig-formatter@1.0.11 OK for: jwa@2.0.1 want: 1.0.11
+104 silly reify moves {}
+105 silly audit bulk request {
+105 silly audit   '@cspotcode/source-map-support': [ '0.8.1' ],
+105 silly audit   '@jridgewell/resolve-uri': [ '3.1.2' ],
+105 silly audit   '@jridgewell/sourcemap-codec': [ '1.5.5' ],
+105 silly audit   '@jridgewell/trace-mapping': [ '0.3.9' ],
+105 silly audit   '@mongodb-js/saslprep': [ '1.4.6' ],
+105 silly audit   '@tsconfig/node10': [ '1.0.12' ],
+105 silly audit   '@tsconfig/node12': [ '1.0.11' ],
+105 silly audit   '@tsconfig/node14': [ '1.0.3' ],
+105 silly audit   '@tsconfig/node16': [ '1.0.4' ],
+105 silly audit   '@types/body-parser': [ '1.19.6' ],
+105 silly audit   '@types/connect': [ '3.4.38' ],
+105 silly audit   '@types/cors': [ '2.8.19' ],
+105 silly audit   '@types/express': [ '4.17.25' ],
+105 silly audit   '@types/express-serve-static-core': [ '4.19.8' ],
+105 silly audit   '@types/http-errors': [ '2.0.5' ],
+105 silly audit   '@types/mime': [ '1.3.5' ],
+105 silly audit   '@types/morgan': [ '1.9.10' ],
+105 silly audit   '@types/node': [ '20.19.37', '18.19.130' ],
+105 silly audit   '@types/node-fetch': [ '2.6.13' ],
+105 silly audit   '@types/qs': [ '6.15.0' ],
+105 silly audit   '@types/range-parser': [ '1.2.7' ],
+105 silly audit   '@types/send': [ '1.2.1', '0.17.6' ],
+105 silly audit   '@types/serve-static': [ '1.15.10' ],
+105 silly audit   '@types/strip-bom': [ '3.0.0' ],
+105 silly audit   '@types/strip-json-comments': [ '0.0.30' ],
+105 silly audit   '@types/uuid': [ '10.0.0' ],
+105 silly audit   '@types/webidl-conversions': [ '7.0.3' ],
+105 silly audit   '@types/whatwg-url': [ '11.0.5' ],
+105 silly audit   'abort-controller': [ '3.0.0' ],
+105 silly audit   accepts: [ '1.3.8' ],
+105 silly audit   acorn: [ '8.16.0' ],
+105 silly audit   'acorn-walk': [ '8.3.5' ],
+105 silly audit   agentkeepalive: [ '4.6.0' ],
+105 silly audit   anymatch: [ '3.1.3' ],
+105 silly audit   arg: [ '4.1.3' ],
+105 silly audit   'array-flatten': [ '1.1.1' ],
+105 silly audit   asynckit: [ '0.4.0' ],
+105 silly audit   'balanced-match': [ '1.0.2' ],
+105 silly audit   'basic-auth': [ '2.0.1' ],
+105 silly audit   'safe-buffer': [ '5.1.2', '5.2.1' ],
+105 silly audit   'binary-extensions': [ '2.3.0' ],
+105 silly audit   'body-parser': [ '1.20.4' ],
+105 silly audit   'brace-expansion': [ '1.1.12' ],
+105 silly audit   braces: [ '3.0.3' ],
+105 silly audit   bson: [ '6.10.4' ],
+105 silly audit   'buffer-from': [ '1.1.2' ],
+105 silly audit   bytes: [ '3.1.2' ],
+105 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+105 silly audit   'call-bound': [ '1.0.4' ],
+105 silly audit   chokidar: [ '3.6.0' ],
+105 silly audit   'combined-stream': [ '1.0.8' ],
+105 silly audit   'concat-map': [ '0.0.1' ],
+105 silly audit   'content-disposition': [ '0.5.4' ],
+105 silly audit   'content-type': [ '1.0.5' ],
+105 silly audit   cookie: [ '0.7.2' ],
+105 silly audit   'cookie-signature': [ '1.0.7' ],
+105 silly audit   cors: [ '2.8.6' ],
+105 silly audit   'create-require': [ '1.1.1' ],
+105 silly audit   debug: [ '2.6.9', '4.4.3' ],
+105 silly audit   'delayed-stream': [ '1.0.0' ],
+105 silly audit   depd: [ '2.0.0' ],
+105 silly audit   destroy: [ '1.2.0' ],
+105 silly audit   diff: [ '4.0.4' ],
+105 silly audit   dotenv: [ '16.6.1' ],
+105 silly audit   'dunder-proto': [ '1.0.1' ],
+105 silly audit   'dynamic-dedupe': [ '0.3.0' ],
+105 silly audit   'ee-first': [ '1.1.1' ],
+105 silly audit   encodeurl: [ '2.0.0' ],
+105 silly audit   'es-define-property': [ '1.0.1' ],
+105 silly audit   'es-errors': [ '1.3.0' ],
+105 silly audit   'es-object-atoms': [ '1.1.1' ],
+105 silly audit   'es-set-tostringtag': [ '2.1.0' ],
+105 silly audit   'escape-html': [ '1.0.3' ],
+105 silly audit   etag: [ '1.8.1' ],
+105 silly audit   'event-target-shim': [ '5.0.1' ],
+105 silly audit   express: [ '4.22.1' ],
+105 silly audit   'fill-range': [ '7.1.1' ],
+105 silly audit   finalhandler: [ '1.3.2' ],
+105 silly audit   'form-data': [ '4.0.5' ],
+105 silly audit   'form-data-encoder': [ '1.7.2' ],
+105 silly audit   'formdata-node': [ '4.4.1' ],
+105 silly audit   forwarded: [ '0.2.0' ],
+105 silly audit   fresh: [ '0.5.2' ],
+105 silly audit   'fs.realpath': [ '1.0.0' ],
+105 silly audit   fsevents: [ '2.3.3' ],
+105 silly audit   'function-bind': [ '1.1.2' ],
+105 silly audit   'get-intrinsic': [ '1.3.0' ],
+105 silly audit   'get-proto': [ '1.0.1' ],
+105 silly audit   glob: [ '7.2.3' ],
+105 silly audit   'glob-parent': [ '5.1.2' ],
+105 silly audit   gopd: [ '1.2.0' ],
+105 silly audit   'has-symbols': [ '1.1.0' ],
+105 silly audit   'has-tostringtag': [ '1.0.2' ],
+105 silly audit   hasown: [ '2.0.2' ],
+105 silly audit   'http-errors': [ '2.0.1' ],
+105 silly audit   'humanize-ms': [ '1.2.1' ],
+105 silly audit   'iconv-lite': [ '0.4.24' ],
+105 silly audit   inflight: [ '1.0.6' ],
+105 silly audit   inherits: [ '2.0.4' ],
+105 silly audit   'ipaddr.js': [ '1.9.1' ],
+105 silly audit   'is-binary-path': [ '2.1.0' ],
+105 silly audit   'is-core-module': [ '2.16.1' ],
+105 silly audit   'is-extglob': [ '2.1.1' ],
+105 silly audit   'is-glob': [ '4.0.3' ],
+105 silly audit   'is-number': [ '7.0.0' ],
+105 silly audit   kareem: [ '2.6.3' ],
+105 silly audit   'make-error': [ '1.3.6' ],
+105 silly audit   'math-intrinsics': [ '1.1.0' ],
+105 silly audit   'media-typer': [ '0.3.0' ],
+105 silly audit   'memory-pager': [ '1.5.0' ],
+105 silly audit   'merge-descriptors': [ '1.0.3' ],
+105 silly audit   methods: [ '1.1.2' ],
+105 silly audit   mime: [ '1.6.0' ],
+105 silly audit   'mime-db': [ '1.52.0' ],
+105 silly audit   'mime-types': [ '2.1.35' ],
+105 silly audit   minimatch: [ '3.1.5' ],
+105 silly audit   minimist: [ '1.2.8' ],
+105 silly audit   mkdirp: [ '1.0.4' ],
+105 silly audit   mongodb: [ '6.20.0' ],
+105 silly audit   'mongodb-connection-string-url': [ '3.0.2' ],
+105 silly audit   mongoose: [ '8.23.0' ],
+105 silly audit   ms: [ '2.1.3', '2.0.0' ],
+105 silly audit   morgan: [ '1.10.1' ],
+105 silly audit   'on-finished': [ '2.3.0', '2.4.1' ],
+105 silly audit   mpath: [ '0.9.0' ],
+105 silly audit   mquery: [ '5.0.0' ],
+105 silly audit   negotiator: [ '0.6.3' ],
+105 silly audit   'node-domexception': [ '1.0.0' ],
+105 silly audit   'node-fetch': [ '2.7.0' ],
+105 silly audit   tr46: [ '0.0.3', '5.1.1' ],
+105 silly audit   'webidl-conversions': [ '3.0.1', '7.0.0' ],
+105 silly audit   'whatwg-url': [ '5.0.0', '14.2.0' ],
+105 silly audit   'normalize-path': [ '3.0.0' ],
+105 silly audit   'object-assign': [ '4.1.1' ],
+105 silly audit   'object-inspect': [ '1.13.4' ],
+105 silly audit   'on-headers': [ '1.1.0' ],
+105 silly audit   once: [ '1.4.0' ],
+105 silly audit   openai: [ '4.104.0' ],
+105 silly audit   'undici-types': [ '5.26.5', '6.21.0' ],
+105 silly audit   parseurl: [ '1.3.3' ],
+105 silly audit   'path-is-absolute': [ '1.0.1' ],
+105 silly audit   'path-parse': [ '1.0.7' ],
+105 silly audit   'path-to-regexp': [ '0.1.12' ],
+105 silly audit   picomatch: [ '2.3.2' ],
+105 silly audit   'proxy-addr': [ '2.0.7' ],
+105 silly audit   punycode: [ '2.3.1' ],
+105 silly audit   qs: [ '6.14.2' ],
+105 silly audit   'range-parser': [ '1.2.1' ],
+105 silly audit   'raw-body': [ '2.5.3' ],
+105 silly audit   readdirp: [ '3.6.0' ],
+105 silly audit   resolve: [ '1.22.11' ],
+105 silly audit   rimraf: [ '2.7.1' ],
+105 silly audit   'safer-buffer': [ '2.1.2' ],
+105 silly audit   send: [ '0.19.2' ],
+105 silly audit   'serve-static': [ '1.16.3' ],
+105 silly audit   setprototypeof: [ '1.2.0' ],
+105 silly audit   'side-channel': [ '1.1.0' ],
+105 silly audit   'side-channel-list': [ '1.0.0' ],
+105 silly audit   'side-channel-map': [ '1.0.1' ],
+105 silly audit   'side-channel-weakmap': [ '1.0.2' ],
+105 silly audit   sift: [ '17.1.3' ],
+105 silly audit   'source-map': [ '0.6.1' ],
+105 silly audit   'source-map-support': [ '0.5.21' ],
+105 silly audit   'sparse-bitfield': [ '3.0.3' ],
+105 silly audit   statuses: [ '2.0.2' ],
+105 silly audit   'strip-bom': [ '3.0.0' ],
+105 silly audit   'strip-json-comments': [ '2.0.1' ],
+105 silly audit   'supports-preserve-symlinks-flag': [ '1.0.0' ],
+105 silly audit   'to-regex-range': [ '5.0.1' ],
+105 silly audit   toidentifier: [ '1.0.1' ],
+105 silly audit   'tree-kill': [ '1.2.2' ],
+105 silly audit   'ts-node': [ '10.9.2' ],
+105 silly audit   'ts-node-dev': [ '2.0.0' ],
+105 silly audit   tsconfig: [ '7.0.0' ],
+105 silly audit   'type-is': [ '1.6.18' ],
+105 silly audit   typescript: [ '5.9.3' ],
+105 silly audit   unpipe: [ '1.0.0' ],
+105 silly audit   'utils-merge': [ '1.0.1' ],
+105 silly audit   uuid: [ '10.0.0' ],
+105 silly audit   'v8-compile-cache-lib': [ '3.0.1' ],
+105 silly audit   vary: [ '1.1.2' ],
+105 silly audit   'web-streams-polyfill': [ '4.0.0-beta.3' ],
+105 silly audit   wrappy: [ '1.0.2' ],
+105 silly audit   xtend: [ '4.0.2' ],
+105 silly audit   yn: [ '3.1.1' ],
+105 silly audit   '@types/bcryptjs': [ '2.4.6' ],
+105 silly audit   '@types/jsonwebtoken': [ '9.0.10' ],
+105 silly audit   bcryptjs: [ '2.4.3' ],
+105 silly audit   jsonwebtoken: [ '9.0.3' ],
+105 silly audit   '@types/ms': [ '2.1.0' ],
+105 silly audit   jws: [ '4.0.1' ],
+105 silly audit   'lodash.includes': [ '4.3.0' ],
+105 silly audit   'lodash.isboolean': [ '3.0.3' ],
+105 silly audit   'lodash.isinteger': [ '4.0.4' ],
+105 silly audit   'lodash.isnumber': [ '3.0.3' ],
+105 silly audit   'lodash.isplainobject': [ '4.0.6' ],
+105 silly audit   'lodash.isstring': [ '4.0.1' ],
+105 silly audit   'lodash.once': [ '4.1.1' ],
+105 silly audit   semver: [ '7.7.4' ],
+105 silly audit   jwa: [ '2.0.1' ],
+105 silly audit   'buffer-equal-constant-time': [ '1.0.1' ],
+105 silly audit   'ecdsa-sig-formatter': [ '1.0.11' ]
+105 silly audit }
+106 verbose reify failed optional dependency D:\cursorprogream\backend\node_modules\fsevents
+107 silly reify mark deleted [ 'D:\\cursorprogream\\backend\\node_modules\\fsevents' ]
+108 silly tarball no local data for ecdsa-sig-formatter@https://registry.npmmirror.com/ecdsa-sig-formatter/-/ecdsa-sig-formatter-1.0.11.tgz. Extracting by manifest.
+109 silly tarball no local data for buffer-equal-constant-time@https://registry.npmmirror.com/buffer-equal-constant-time/-/buffer-equal-constant-time-1.0.1.tgz. Extracting by manifest.
+110 silly tarball no local data for lodash.once@https://registry.npmmirror.com/lodash.once/-/lodash.once-4.1.1.tgz. Extracting by manifest.
+111 silly tarball no local data for lodash.isstring@https://registry.npmmirror.com/lodash.isstring/-/lodash.isstring-4.0.1.tgz. Extracting by manifest.
+112 silly tarball no local data for jwa@https://registry.npmmirror.com/jwa/-/jwa-2.0.1.tgz. Extracting by manifest.
+113 silly tarball no local data for lodash.isplainobject@https://registry.npmmirror.com/lodash.isplainobject/-/lodash.isplainobject-4.0.6.tgz. Extracting by manifest.
+114 silly tarball no local data for semver@https://registry.npmmirror.com/semver/-/semver-7.7.4.tgz. Extracting by manifest.
+115 silly tarball no local data for lodash.isnumber@https://registry.npmmirror.com/lodash.isnumber/-/lodash.isnumber-3.0.3.tgz. Extracting by manifest.
+116 silly tarball no local data for lodash.isinteger@https://registry.npmmirror.com/lodash.isinteger/-/lodash.isinteger-4.0.4.tgz. Extracting by manifest.
+117 silly tarball no local data for @types/ms@https://registry.npmmirror.com/@types/ms/-/ms-2.1.0.tgz. Extracting by manifest.
+118 silly tarball no local data for lodash.includes@https://registry.npmmirror.com/lodash.includes/-/lodash.includes-4.3.0.tgz. Extracting by manifest.
+119 silly tarball no local data for @types/bcryptjs@https://registry.npmmirror.com/@types/bcryptjs/-/bcryptjs-2.4.6.tgz. Extracting by manifest.
+120 silly tarball no local data for @types/jsonwebtoken@https://registry.npmmirror.com/@types/jsonwebtoken/-/jsonwebtoken-9.0.10.tgz. Extracting by manifest.
+121 silly tarball no local data for bcryptjs@https://registry.npmmirror.com/bcryptjs/-/bcryptjs-2.4.3.tgz. Extracting by manifest.
+122 silly tarball no local data for lodash.isboolean@https://registry.npmmirror.com/lodash.isboolean/-/lodash.isboolean-3.0.3.tgz. Extracting by manifest.
+123 silly tarball no local data for jsonwebtoken@https://registry.npmmirror.com/jsonwebtoken/-/jsonwebtoken-9.0.3.tgz. Extracting by manifest.
+124 silly tarball no local data for jws@https://registry.npmmirror.com/jws/-/jws-4.0.1.tgz. Extracting by manifest.
+125 http fetch POST 404 https://registry.npmmirror.com/-/npm/v1/security/advisories/bulk 40ms
+126 silly audit bulk request failed [object Object]
+127 http fetch POST 404 https://registry.npmmirror.com/-/npm/v1/security/audits/quick 51ms
+128 verbose audit error HttpErrorGeneral: 404 Not Found - POST https://registry.npmmirror.com/-/npm/v1/security/audits/quick - [NOT_IMPLEMENTED] /-/npm/v1/security/* not implemented yet
+128 verbose audit error     at D:\develop\nodejs\node_modules\npm\node_modules\npm-registry-fetch\lib\check-response.js:95:15
+128 verbose audit error     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+128 verbose audit error     at async [getReport] (D:\develop\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\audit-report.js:336:21)
+128 verbose audit error     at async AuditReport.run (D:\develop\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\audit-report.js:106:19) {
+128 verbose audit error   headers: [Object: null prototype] {
+128 verbose audit error     server: [ 'Tengine' ],
+128 verbose audit error     date: [ 'Fri, 27 Mar 2026 02:33:18 GMT' ],
+128 verbose audit error     'content-type': [ 'application/json' ],
+128 verbose audit error     'transfer-encoding': [ 'chunked' ],
+128 verbose audit error     connection: [ 'keep-alive' ],
+128 verbose audit error     'strict-transport-security': [ 'max-age=5184000' ],
+128 verbose audit error     via: [ 'kunlun2.cn6935[,404666]' ],
+128 verbose audit error     'timing-allow-origin': [ '*' ],
+128 verbose audit error     eagleid: [ '7a9c851617745787981188652e' ],
+128 verbose audit error     'x-fetch-attempts': [ '1' ]
+128 verbose audit error   },
+128 verbose audit error   statusCode: 404,
+128 verbose audit error   code: 'E404',
+128 verbose audit error   method: 'POST',
+128 verbose audit error   uri: 'https://registry.npmmirror.com/-/npm/v1/security/audits/quick',
+128 verbose audit error   body: {
+128 verbose audit error     error: '[NOT_IMPLEMENTED] /-/npm/v1/security/* not implemented yet'
+128 verbose audit error   },
+128 verbose audit error   pkgid: undefined
+128 verbose audit error }
+129 silly audit error [object Object]
+130 silly audit report null
+131 http fetch GET 200 https://cdn.npmmirror.com/packages/lodash.isplainobject/4.0.6/lodash.isplainobject-4.0.6.tgz 277ms (cache miss)
+132 http fetch GET 200 https://cdn.npmmirror.com/packages/lodash.isboolean/3.0.3/lodash.isboolean-3.0.3.tgz 273ms (cache miss)
+133 http fetch GET 200 https://cdn.npmmirror.com/packages/lodash.isinteger/4.0.4/lodash.isinteger-4.0.4.tgz 287ms (cache miss)
+134 http fetch GET 200 https://cdn.npmmirror.com/packages/lodash.isnumber/3.0.3/lodash.isnumber-3.0.3.tgz 288ms (cache miss)
+135 http fetch GET 200 https://cdn.npmmirror.com/packages/lodash.once/4.1.1/lodash.once-4.1.1.tgz 292ms (cache miss)
+136 http fetch GET 200 https://cdn.npmmirror.com/packages/lodash.isstring/4.0.1/lodash.isstring-4.0.1.tgz 298ms (cache miss)
+137 http fetch GET 200 https://cdn.npmmirror.com/packages/lodash.includes/4.3.0/lodash.includes-4.3.0.tgz 295ms (cache miss)
+138 http fetch GET 200 https://cdn.npmmirror.com/packages/%40types/jsonwebtoken/9.0.10/jsonwebtoken-9.0.10.tgz 294ms (cache miss)
+139 http fetch GET 200 https://cdn.npmmirror.com/packages/jwa/2.0.1/jwa-2.0.1.tgz 299ms (cache miss)
+140 http fetch GET 200 https://cdn.npmmirror.com/packages/jws/4.0.1/jws-4.0.1.tgz 291ms (cache miss)
+141 http fetch GET 200 https://cdn.npmmirror.com/packages/%40types/bcryptjs/2.4.6/bcryptjs-2.4.6.tgz 301ms (cache miss)
+142 http fetch GET 200 https://cdn.npmmirror.com/packages/buffer-equal-constant-time/1.0.1/buffer-equal-constant-time-1.0.1.tgz 309ms (cache miss)
+143 http fetch GET 200 https://cdn.npmmirror.com/packages/ecdsa-sig-formatter/1.0.11/ecdsa-sig-formatter-1.0.11.tgz 310ms (cache miss)
+144 http fetch GET 200 https://cdn.npmmirror.com/packages/%40types/ms/2.1.0/ms-2.1.0.tgz 310ms (cache miss)
+145 http fetch GET 200 https://cdn.npmmirror.com/packages/jsonwebtoken/9.0.3/jsonwebtoken-9.0.3.tgz 319ms (cache miss)
+146 http fetch GET 200 https://cdn.npmmirror.com/packages/bcryptjs/2.4.3/bcryptjs-2.4.3.tgz 354ms (cache miss)
+147 http fetch GET 200 https://cdn.npmmirror.com/packages/semver/7.7.4/semver-7.7.4.tgz 373ms (cache miss)
+148 silly ADD node_modules/ecdsa-sig-formatter
+149 silly ADD node_modules/buffer-equal-constant-time
+150 silly ADD node_modules/jwa
+151 silly ADD node_modules/semver
+152 silly ADD node_modules/lodash.once
+153 silly ADD node_modules/lodash.isstring
+154 silly ADD node_modules/lodash.isplainobject
+155 silly ADD node_modules/lodash.isnumber
+156 silly ADD node_modules/lodash.isinteger
+157 silly ADD node_modules/lodash.isboolean
+158 silly ADD node_modules/lodash.includes
+159 silly ADD node_modules/jws
+160 silly ADD node_modules/@types/ms
+161 silly ADD node_modules/jsonwebtoken
+162 silly ADD node_modules/jsonwebtoken/node_modules/ms
+163 silly ADD node_modules/bcryptjs
+164 silly ADD node_modules/@types/jsonwebtoken
+165 silly ADD node_modules/@types/bcryptjs
+166 silly ADD
+167 verbose cwd D:\cursorprogream\backend
+168 verbose os Windows_NT 10.0.26100
+169 verbose node v20.16.0
+170 verbose npm  v10.8.1
+171 verbose exit 0
+172 info ok

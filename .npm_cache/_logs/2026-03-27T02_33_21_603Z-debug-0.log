@@ -1,0 +1,536 @@
+0 verbose cli D:\develop\nodejs\node.exe D:\develop\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.8.1
+2 info using node@v20.16.0
+3 silly config load:file:D:\develop\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\cursorprogream\frontend\.npmrc
+5 silly config load:file:C:\Users\37309\.npmrc
+6 silly config load:file:D:\develop\nodejs\node_global\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install" "--cache" "d:\\cursorprogream\\.npm_cache"
+9 verbose logfile logs-max:10 dir:d:\cursorprogream\.npm_cache\_logs\2026-03-27T02_33_21_603Z-
+10 verbose logfile d:\cursorprogream\.npm_cache\_logs\2026-03-27T02_33_21_603Z-debug-0.log
+11 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+12 silly logfile done cleaning log files
+13 silly idealTree buildDeps
+14 silly fetch manifest axios@^1.11.0
+15 silly packumentCache full:https://registry.npmmirror.com/axios cache-miss
+16 http fetch GET 200 https://registry.npmmirror.com/axios 321ms (cache miss)
+17 silly packumentCache full:https://registry.npmmirror.com/axios set size:120272 disposed:false
+18 silly placeDep ROOT axios@1.13.6 OK for: ai-chat-frontend@1.0.0 want: ^1.11.0
+19 silly fetch manifest follow-redirects@^1.15.11
+20 silly packumentCache full:https://registry.npmmirror.com/follow-redirects cache-miss
+21 silly fetch manifest form-data@^4.0.5
+22 silly packumentCache full:https://registry.npmmirror.com/form-data cache-miss
+23 silly fetch manifest proxy-from-env@^1.1.0
+24 silly packumentCache full:https://registry.npmmirror.com/proxy-from-env cache-miss
+25 http fetch GET 200 https://registry.npmmirror.com/follow-redirects 68ms (cache miss)
+26 silly packumentCache full:https://registry.npmmirror.com/follow-redirects set size:29692 disposed:false
+27 http fetch GET 200 https://registry.npmmirror.com/form-data 104ms (cache revalidated)
+28 silly packumentCache full:https://registry.npmmirror.com/form-data set size:143266 disposed:false
+29 http fetch GET 200 https://registry.npmmirror.com/proxy-from-env 109ms (cache miss)
+30 silly packumentCache full:https://registry.npmmirror.com/proxy-from-env set size:6518 disposed:false
+31 silly placeDep ROOT follow-redirects@1.15.11 OK for: axios@1.13.6 want: ^1.15.11
+32 silly placeDep ROOT form-data@4.0.5 OK for: axios@1.13.6 want: ^4.0.5
+33 silly placeDep ROOT proxy-from-env@1.1.0 OK for: axios@1.13.6 want: ^1.1.0
+34 silly fetch manifest asynckit@^0.4.0
+35 silly packumentCache full:https://registry.npmmirror.com/asynckit cache-miss
+36 silly fetch manifest combined-stream@^1.0.8
+37 silly packumentCache full:https://registry.npmmirror.com/combined-stream cache-miss
+38 silly fetch manifest es-set-tostringtag@^2.1.0
+39 silly packumentCache full:https://registry.npmmirror.com/es-set-tostringtag cache-miss
+40 silly fetch manifest hasown@^2.0.2
+41 silly packumentCache full:https://registry.npmmirror.com/hasown cache-miss
+42 silly fetch manifest mime-types@^2.1.12
+43 silly packumentCache full:https://registry.npmmirror.com/mime-types cache-miss
+44 http fetch GET 200 https://registry.npmmirror.com/combined-stream 75ms (cache revalidated)
+45 silly packumentCache full:https://registry.npmmirror.com/combined-stream set size:34345 disposed:false
+46 http fetch GET 200 https://registry.npmmirror.com/hasown 76ms (cache revalidated)
+47 silly packumentCache full:https://registry.npmmirror.com/hasown set size:12847 disposed:false
+48 http fetch GET 200 https://registry.npmmirror.com/asynckit 82ms (cache revalidated)
+49 silly packumentCache full:https://registry.npmmirror.com/asynckit set size:19053 disposed:false
+50 http fetch GET 200 https://registry.npmmirror.com/es-set-tostringtag 107ms (cache revalidated)
+51 silly packumentCache full:https://registry.npmmirror.com/es-set-tostringtag set size:22694 disposed:false
+52 http fetch GET 200 https://registry.npmmirror.com/mime-types 116ms (cache revalidated)
+53 silly packumentCache full:https://registry.npmmirror.com/mime-types set size:123243 disposed:false
+54 silly placeDep ROOT asynckit@0.4.0 OK for: form-data@4.0.5 want: ^0.4.0
+55 silly placeDep ROOT combined-stream@1.0.8 OK for: form-data@4.0.5 want: ^1.0.8
+56 silly placeDep ROOT es-set-tostringtag@2.1.0 OK for: form-data@4.0.5 want: ^2.1.0
+57 silly placeDep ROOT hasown@2.0.2 OK for: form-data@4.0.5 want: ^2.0.2
+58 silly placeDep ROOT mime-types@2.1.35 OK for: form-data@4.0.5 want: ^2.1.12
+59 silly fetch manifest delayed-stream@~1.0.0
+60 silly packumentCache full:https://registry.npmmirror.com/delayed-stream cache-miss
+61 silly fetch manifest es-errors@^1.3.0
+62 silly packumentCache full:https://registry.npmmirror.com/es-errors cache-miss
+63 silly fetch manifest get-intrinsic@^1.2.6
+64 silly packumentCache full:https://registry.npmmirror.com/get-intrinsic cache-miss
+65 silly fetch manifest has-tostringtag@^1.0.2
+66 silly packumentCache full:https://registry.npmmirror.com/has-tostringtag cache-miss
+67 silly fetch manifest function-bind@^1.1.2
+68 silly packumentCache full:https://registry.npmmirror.com/function-bind cache-miss
+69 silly fetch manifest mime-db@1.52.0
+70 silly packumentCache full:https://registry.npmmirror.com/mime-db cache-miss
+71 http fetch GET 200 https://registry.npmmirror.com/es-errors 76ms (cache revalidated)
+72 silly packumentCache full:https://registry.npmmirror.com/es-errors set size:17576 disposed:false
+73 http fetch GET 200 https://registry.npmmirror.com/mime-db 78ms (cache revalidated)
+74 silly packumentCache full:https://registry.npmmirror.com/mime-db set size:147903 disposed:false
+75 http fetch GET 200 https://registry.npmmirror.com/has-tostringtag 84ms (cache revalidated)
+76 silly packumentCache full:https://registry.npmmirror.com/has-tostringtag set size:13246 disposed:false
+77 http fetch GET 200 https://registry.npmmirror.com/function-bind 217ms (cache revalidated)
+78 silly packumentCache full:https://registry.npmmirror.com/function-bind set size:15630 disposed:false
+79 http fetch GET 200 https://registry.npmmirror.com/delayed-stream 228ms (cache revalidated)
+80 silly packumentCache full:https://registry.npmmirror.com/delayed-stream set size:16626 disposed:false
+81 http fetch GET 200 https://registry.npmmirror.com/get-intrinsic 254ms (cache revalidated)
+82 silly packumentCache full:https://registry.npmmirror.com/get-intrinsic set size:57532 disposed:false
+83 silly placeDep ROOT delayed-stream@1.0.0 OK for: combined-stream@1.0.8 want: ~1.0.0
+84 silly placeDep ROOT es-errors@1.3.0 OK for: es-set-tostringtag@2.1.0 want: ^1.3.0
+85 silly placeDep ROOT get-intrinsic@1.3.0 OK for: es-set-tostringtag@2.1.0 want: ^1.2.6
+86 silly placeDep ROOT has-tostringtag@1.0.2 OK for: es-set-tostringtag@2.1.0 want: ^1.0.2
+87 silly fetch manifest call-bind-apply-helpers@^1.0.2
+88 silly packumentCache full:https://registry.npmmirror.com/call-bind-apply-helpers cache-miss
+89 silly fetch manifest es-define-property@^1.0.1
+90 silly packumentCache full:https://registry.npmmirror.com/es-define-property cache-miss
+91 silly fetch manifest es-object-atoms@^1.1.1
+92 silly packumentCache full:https://registry.npmmirror.com/es-object-atoms cache-miss
+93 silly fetch manifest get-proto@^1.0.1
+94 silly packumentCache full:https://registry.npmmirror.com/get-proto cache-miss
+95 silly fetch manifest gopd@^1.2.0
+96 silly packumentCache full:https://registry.npmmirror.com/gopd cache-miss
+97 silly fetch manifest has-symbols@^1.1.0
+98 silly packumentCache full:https://registry.npmmirror.com/has-symbols cache-miss
+99 silly fetch manifest math-intrinsics@^1.1.0
+100 silly packumentCache full:https://registry.npmmirror.com/math-intrinsics cache-miss
+101 silly fetch manifest has-symbols@^1.0.3
+102 silly packumentCache full:https://registry.npmmirror.com/has-symbols cache-miss
+103 http fetch GET 200 https://registry.npmmirror.com/has-symbols 67ms (cache revalidated)
+104 silly packumentCache full:https://registry.npmmirror.com/has-symbols set size:19589 disposed:false
+105 http fetch GET 200 https://registry.npmmirror.com/has-symbols 71ms (cache revalidated)
+106 silly packumentCache full:https://registry.npmmirror.com/has-symbols set size:19589 disposed:false
+107 silly packumentCache full:https://registry.npmmirror.com/has-symbols dispose
+108 http fetch GET 200 https://registry.npmmirror.com/math-intrinsics 73ms (cache revalidated)
+109 silly packumentCache full:https://registry.npmmirror.com/math-intrinsics set size:9530 disposed:false
+110 http fetch GET 200 https://registry.npmmirror.com/call-bind-apply-helpers 80ms (cache revalidated)
+111 silly packumentCache full:https://registry.npmmirror.com/call-bind-apply-helpers set size:13140 disposed:false
+112 http fetch GET 200 https://registry.npmmirror.com/get-proto 79ms (cache revalidated)
+113 silly packumentCache full:https://registry.npmmirror.com/get-proto set size:8565 disposed:false
+114 http fetch GET 200 https://registry.npmmirror.com/es-define-property 82ms (cache revalidated)
+115 silly packumentCache full:https://registry.npmmirror.com/es-define-property set size:8807 disposed:false
+116 http fetch GET 200 https://registry.npmmirror.com/gopd 82ms (cache revalidated)
+117 silly packumentCache full:https://registry.npmmirror.com/gopd set size:11756 disposed:false
+118 http fetch GET 200 https://registry.npmmirror.com/es-object-atoms 109ms (cache revalidated)
+119 silly packumentCache full:https://registry.npmmirror.com/es-object-atoms set size:15831 disposed:false
+120 silly placeDep ROOT call-bind-apply-helpers@1.0.2 OK for: get-intrinsic@1.3.0 want: ^1.0.2
+121 silly placeDep ROOT es-define-property@1.0.1 OK for: get-intrinsic@1.3.0 want: ^1.0.1
+122 silly placeDep ROOT es-object-atoms@1.1.1 OK for: get-intrinsic@1.3.0 want: ^1.1.1
+123 silly placeDep ROOT function-bind@1.1.2 OK for: get-intrinsic@1.3.0 want: ^1.1.2
+124 silly placeDep ROOT get-proto@1.0.1 OK for: get-intrinsic@1.3.0 want: ^1.0.1
+125 silly placeDep ROOT gopd@1.2.0 OK for: get-intrinsic@1.3.0 want: ^1.2.0
+126 silly placeDep ROOT has-symbols@1.1.0 OK for: get-intrinsic@1.3.0 want: ^1.1.0
+127 silly placeDep ROOT math-intrinsics@1.1.0 OK for: get-intrinsic@1.3.0 want: ^1.1.0
+128 silly fetch manifest dunder-proto@^1.0.1
+129 silly packumentCache full:https://registry.npmmirror.com/dunder-proto cache-miss
+130 http fetch GET 200 https://registry.npmmirror.com/dunder-proto 63ms (cache revalidated)
+131 silly packumentCache full:https://registry.npmmirror.com/dunder-proto set size:8521 disposed:false
+132 silly placeDep ROOT dunder-proto@1.0.1 OK for: get-proto@1.0.1 want: ^1.0.1
+133 silly placeDep ROOT mime-db@1.52.0 OK for: mime-types@2.1.35 want: 1.52.0
+134 silly reify moves {}
+135 silly audit bulk request {
+135 silly audit   '@babel/code-frame': [ '7.29.0' ],
+135 silly audit   '@babel/compat-data': [ '7.29.0' ],
+135 silly audit   '@babel/core': [ '7.29.0' ],
+135 silly audit   '@babel/generator': [ '7.29.1' ],
+135 silly audit   '@babel/helper-compilation-targets': [ '7.28.6' ],
+135 silly audit   '@babel/helper-globals': [ '7.28.0' ],
+135 silly audit   '@babel/helper-module-imports': [ '7.28.6' ],
+135 silly audit   '@babel/helper-module-transforms': [ '7.28.6' ],
+135 silly audit   '@babel/helper-plugin-utils': [ '7.28.6' ],
+135 silly audit   '@babel/helper-string-parser': [ '7.27.1' ],
+135 silly audit   '@babel/helper-validator-identifier': [ '7.28.5' ],
+135 silly audit   '@babel/helper-validator-option': [ '7.27.1' ],
+135 silly audit   '@babel/helpers': [ '7.29.2' ],
+135 silly audit   '@babel/parser': [ '7.29.2' ],
+135 silly audit   '@babel/plugin-transform-react-jsx-self': [ '7.27.1' ],
+135 silly audit   '@babel/plugin-transform-react-jsx-source': [ '7.27.1' ],
+135 silly audit   '@babel/template': [ '7.28.6' ],
+135 silly audit   '@babel/traverse': [ '7.29.0' ],
+135 silly audit   '@babel/types': [ '7.29.0' ],
+135 silly audit   '@esbuild/aix-ppc64': [ '0.21.5' ],
+135 silly audit   '@esbuild/android-arm': [ '0.21.5' ],
+135 silly audit   '@esbuild/android-arm64': [ '0.21.5' ],
+135 silly audit   '@esbuild/android-x64': [ '0.21.5' ],
+135 silly audit   '@esbuild/darwin-arm64': [ '0.21.5' ],
+135 silly audit   '@esbuild/darwin-x64': [ '0.21.5' ],
+135 silly audit   '@esbuild/freebsd-arm64': [ '0.21.5' ],
+135 silly audit   '@esbuild/freebsd-x64': [ '0.21.5' ],
+135 silly audit   '@esbuild/linux-arm': [ '0.21.5' ],
+135 silly audit   '@esbuild/linux-arm64': [ '0.21.5' ],
+135 silly audit   '@esbuild/linux-ia32': [ '0.21.5' ],
+135 silly audit   '@esbuild/linux-loong64': [ '0.21.5' ],
+135 silly audit   '@esbuild/linux-mips64el': [ '0.21.5' ],
+135 silly audit   '@esbuild/linux-ppc64': [ '0.21.5' ],
+135 silly audit   '@esbuild/linux-riscv64': [ '0.21.5' ],
+135 silly audit   '@esbuild/linux-s390x': [ '0.21.5' ],
+135 silly audit   '@esbuild/linux-x64': [ '0.21.5' ],
+135 silly audit   '@esbuild/netbsd-x64': [ '0.21.5' ],
+135 silly audit   '@esbuild/openbsd-x64': [ '0.21.5' ],
+135 silly audit   '@esbuild/sunos-x64': [ '0.21.5' ],
+135 silly audit   '@esbuild/win32-arm64': [ '0.21.5' ],
+135 silly audit   '@esbuild/win32-ia32': [ '0.21.5' ],
+135 silly audit   '@esbuild/win32-x64': [ '0.21.5' ],
+135 silly audit   '@jridgewell/gen-mapping': [ '0.3.13' ],
+135 silly audit   '@jridgewell/remapping': [ '2.3.5' ],
+135 silly audit   '@jridgewell/resolve-uri': [ '3.1.2' ],
+135 silly audit   '@jridgewell/sourcemap-codec': [ '1.5.5' ],
+135 silly audit   '@jridgewell/trace-mapping': [ '0.3.31' ],
+135 silly audit   '@rolldown/pluginutils': [ '1.0.0-beta.27' ],
+135 silly audit   '@rollup/rollup-android-arm-eabi': [ '4.60.0' ],
+135 silly audit   '@rollup/rollup-android-arm64': [ '4.60.0' ],
+135 silly audit   '@rollup/rollup-darwin-arm64': [ '4.60.0' ],
+135 silly audit   '@rollup/rollup-darwin-x64': [ '4.60.0' ],
+135 silly audit   '@rollup/rollup-freebsd-arm64': [ '4.60.0' ],
+135 silly audit   '@rollup/rollup-freebsd-x64': [ '4.60.0' ],
+135 silly audit   '@rollup/rollup-linux-arm-gnueabihf': [ '4.60.0' ],
+135 silly audit   '@rollup/rollup-linux-arm-musleabihf': [ '4.60.0' ],
+135 silly audit   '@rollup/rollup-linux-arm64-gnu': [ '4.60.0' ],
+135 silly audit   '@rollup/rollup-linux-arm64-musl': [ '4.60.0' ],
+135 silly audit   '@rollup/rollup-linux-loong64-gnu': [ '4.60.0' ],
+135 silly audit   '@rollup/rollup-linux-loong64-musl': [ '4.60.0' ],
+135 silly audit   '@rollup/rollup-linux-ppc64-gnu': [ '4.60.0' ],
+135 silly audit   '@rollup/rollup-linux-ppc64-musl': [ '4.60.0' ],
+135 silly audit   '@rollup/rollup-linux-riscv64-gnu': [ '4.60.0' ],
+135 silly audit   '@rollup/rollup-linux-riscv64-musl': [ '4.60.0' ],
+135 silly audit   '@rollup/rollup-linux-s390x-gnu': [ '4.60.0' ],
+135 silly audit   '@rollup/rollup-linux-x64-gnu': [ '4.60.0' ],
+135 silly audit   '@rollup/rollup-linux-x64-musl': [ '4.60.0' ],
+135 silly audit   '@rollup/rollup-openbsd-x64': [ '4.60.0' ],
+135 silly audit   '@rollup/rollup-openharmony-arm64': [ '4.60.0' ],
+135 silly audit   '@rollup/rollup-win32-arm64-msvc': [ '4.60.0' ],
+135 silly audit   '@rollup/rollup-win32-ia32-msvc': [ '4.60.0' ],
+135 silly audit   '@rollup/rollup-win32-x64-gnu': [ '4.60.0' ],
+135 silly audit   '@rollup/rollup-win32-x64-msvc': [ '4.60.0' ],
+135 silly audit   '@types/babel__core': [ '7.20.5' ],
+135 silly audit   '@types/babel__generator': [ '7.27.0' ],
+135 silly audit   '@types/babel__template': [ '7.4.4' ],
+135 silly audit   '@types/babel__traverse': [ '7.28.0' ],
+135 silly audit   '@types/estree': [ '1.0.8' ],
+135 silly audit   '@types/prop-types': [ '15.7.15' ],
+135 silly audit   '@types/react': [ '18.3.28' ],
+135 silly audit   '@types/react-dom': [ '18.3.7' ],
+135 silly audit   '@vitejs/plugin-react': [ '4.7.0' ],
+135 silly audit   'baseline-browser-mapping': [ '2.10.10' ],
+135 silly audit   browserslist: [ '4.28.1' ],
+135 silly audit   'caniuse-lite': [ '1.0.30001781' ],
+135 silly audit   'convert-source-map': [ '2.0.0' ],
+135 silly audit   csstype: [ '3.2.3' ],
+135 silly audit   debug: [ '4.4.3' ],
+135 silly audit   'electron-to-chromium': [ '1.5.325' ],
+135 silly audit   esbuild: [ '0.21.5' ],
+135 silly audit   escalade: [ '3.2.0' ],
+135 silly audit   fsevents: [ '2.3.3' ],
+135 silly audit   gensync: [ '1.0.0-beta.2' ],
+135 silly audit   'js-tokens': [ '4.0.0' ],
+135 silly audit   jsesc: [ '3.1.0' ],
+135 silly audit   json5: [ '2.2.3' ],
+135 silly audit   'loose-envify': [ '1.4.0' ],
+135 silly audit   'lru-cache': [ '5.1.1' ],
+135 silly audit   ms: [ '2.1.3' ],
+135 silly audit   nanoid: [ '3.3.11' ],
+135 silly audit   'node-releases': [ '2.0.36' ],
+135 silly audit   picocolors: [ '1.1.1' ],
+135 silly audit   postcss: [ '8.5.8' ],
+135 silly audit   react: [ '18.3.1' ],
+135 silly audit   'react-dom': [ '18.3.1' ],
+135 silly audit   'react-refresh': [ '0.17.0' ],
+135 silly audit   rollup: [ '4.60.0' ],
+135 silly audit   scheduler: [ '0.23.2' ],
+135 silly audit   semver: [ '6.3.1' ],
+135 silly audit   'source-map-js': [ '1.2.1' ],
+135 silly audit   typescript: [ '5.9.3' ],
+135 silly audit   'update-browserslist-db': [ '1.2.3' ],
+135 silly audit   vite: [ '5.4.21' ],
+135 silly audit   yallist: [ '3.1.1' ],
+135 silly audit   axios: [ '1.13.6' ],
+135 silly audit   'follow-redirects': [ '1.15.11' ],
+135 silly audit   'form-data': [ '4.0.5' ],
+135 silly audit   'proxy-from-env': [ '1.1.0' ],
+135 silly audit   asynckit: [ '0.4.0' ],
+135 silly audit   'combined-stream': [ '1.0.8' ],
+135 silly audit   'es-set-tostringtag': [ '2.1.0' ],
+135 silly audit   hasown: [ '2.0.2' ],
+135 silly audit   'mime-types': [ '2.1.35' ],
+135 silly audit   'delayed-stream': [ '1.0.0' ],
+135 silly audit   'es-errors': [ '1.3.0' ],
+135 silly audit   'get-intrinsic': [ '1.3.0' ],
+135 silly audit   'has-tostringtag': [ '1.0.2' ],
+135 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+135 silly audit   'es-define-property': [ '1.0.1' ],
+135 silly audit   'es-object-atoms': [ '1.1.1' ],
+135 silly audit   'function-bind': [ '1.1.2' ],
+135 silly audit   'get-proto': [ '1.0.1' ],
+135 silly audit   gopd: [ '1.2.0' ],
+135 silly audit   'has-symbols': [ '1.1.0' ],
+135 silly audit   'math-intrinsics': [ '1.1.0' ],
+135 silly audit   'dunder-proto': [ '1.0.1' ],
+135 silly audit   'mime-db': [ '1.52.0' ]
+135 silly audit }
+136 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\fsevents
+137 silly reify mark deleted [ 'D:\\cursorprogream\\frontend\\node_modules\\fsevents' ]
+138 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@rollup\rollup-win32-ia32-msvc
+139 silly reify mark deleted [
+139 silly reify   'D:\\cursorprogream\\frontend\\node_modules\\@rollup\\rollup-win32-ia32-msvc'
+139 silly reify ]
+140 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@rollup\rollup-win32-arm64-msvc
+141 silly reify mark deleted [
+141 silly reify   'D:\\cursorprogream\\frontend\\node_modules\\@rollup\\rollup-win32-arm64-msvc'
+141 silly reify ]
+142 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@rollup\rollup-openharmony-arm64
+143 silly reify mark deleted [
+143 silly reify   'D:\\cursorprogream\\frontend\\node_modules\\@rollup\\rollup-openharmony-arm64'
+143 silly reify ]
+144 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@rollup\rollup-openbsd-x64
+145 silly reify mark deleted [
+145 silly reify   'D:\\cursorprogream\\frontend\\node_modules\\@rollup\\rollup-openbsd-x64'
+145 silly reify ]
+146 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@rollup\rollup-linux-x64-musl
+147 silly reify mark deleted [
+147 silly reify   'D:\\cursorprogream\\frontend\\node_modules\\@rollup\\rollup-linux-x64-musl'
+147 silly reify ]
+148 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@rollup\rollup-linux-x64-gnu
+149 silly reify mark deleted [
+149 silly reify   'D:\\cursorprogream\\frontend\\node_modules\\@rollup\\rollup-linux-x64-gnu'
+149 silly reify ]
+150 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@rollup\rollup-linux-s390x-gnu
+151 silly reify mark deleted [
+151 silly reify   'D:\\cursorprogream\\frontend\\node_modules\\@rollup\\rollup-linux-s390x-gnu'
+151 silly reify ]
+152 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@rollup\rollup-linux-riscv64-musl
+153 silly reify mark deleted [
+153 silly reify   'D:\\cursorprogream\\frontend\\node_modules\\@rollup\\rollup-linux-riscv64-musl'
+153 silly reify ]
+154 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@rollup\rollup-linux-riscv64-gnu
+155 silly reify mark deleted [
+155 silly reify   'D:\\cursorprogream\\frontend\\node_modules\\@rollup\\rollup-linux-riscv64-gnu'
+155 silly reify ]
+156 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@rollup\rollup-linux-ppc64-musl
+157 silly reify mark deleted [
+157 silly reify   'D:\\cursorprogream\\frontend\\node_modules\\@rollup\\rollup-linux-ppc64-musl'
+157 silly reify ]
+158 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@rollup\rollup-linux-ppc64-gnu
+159 silly reify mark deleted [
+159 silly reify   'D:\\cursorprogream\\frontend\\node_modules\\@rollup\\rollup-linux-ppc64-gnu'
+159 silly reify ]
+160 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@rollup\rollup-linux-loong64-musl
+161 silly reify mark deleted [
+161 silly reify   'D:\\cursorprogream\\frontend\\node_modules\\@rollup\\rollup-linux-loong64-musl'
+161 silly reify ]
+162 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@rollup\rollup-linux-loong64-gnu
+163 silly reify mark deleted [
+163 silly reify   'D:\\cursorprogream\\frontend\\node_modules\\@rollup\\rollup-linux-loong64-gnu'
+163 silly reify ]
+164 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@rollup\rollup-linux-arm64-musl
+165 silly reify mark deleted [
+165 silly reify   'D:\\cursorprogream\\frontend\\node_modules\\@rollup\\rollup-linux-arm64-musl'
+165 silly reify ]
+166 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@rollup\rollup-linux-arm64-gnu
+167 silly reify mark deleted [
+167 silly reify   'D:\\cursorprogream\\frontend\\node_modules\\@rollup\\rollup-linux-arm64-gnu'
+167 silly reify ]
+168 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@rollup\rollup-linux-arm-musleabihf
+169 silly reify mark deleted [
+169 silly reify   'D:\\cursorprogream\\frontend\\node_modules\\@rollup\\rollup-linux-arm-musleabihf'
+169 silly reify ]
+170 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@rollup\rollup-linux-arm-gnueabihf
+171 silly reify mark deleted [
+171 silly reify   'D:\\cursorprogream\\frontend\\node_modules\\@rollup\\rollup-linux-arm-gnueabihf'
+171 silly reify ]
+172 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@rollup\rollup-freebsd-x64
+173 silly reify mark deleted [
+173 silly reify   'D:\\cursorprogream\\frontend\\node_modules\\@rollup\\rollup-freebsd-x64'
+173 silly reify ]
+174 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@rollup\rollup-freebsd-arm64
+175 silly reify mark deleted [
+175 silly reify   'D:\\cursorprogream\\frontend\\node_modules\\@rollup\\rollup-freebsd-arm64'
+175 silly reify ]
+176 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@rollup\rollup-darwin-x64
+177 silly reify mark deleted [
+177 silly reify   'D:\\cursorprogream\\frontend\\node_modules\\@rollup\\rollup-darwin-x64'
+177 silly reify ]
+178 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@rollup\rollup-darwin-arm64
+179 silly reify mark deleted [
+179 silly reify   'D:\\cursorprogream\\frontend\\node_modules\\@rollup\\rollup-darwin-arm64'
+179 silly reify ]
+180 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@rollup\rollup-android-arm64
+181 silly reify mark deleted [
+181 silly reify   'D:\\cursorprogream\\frontend\\node_modules\\@rollup\\rollup-android-arm64'
+181 silly reify ]
+182 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@rollup\rollup-android-arm-eabi
+183 silly reify mark deleted [
+183 silly reify   'D:\\cursorprogream\\frontend\\node_modules\\@rollup\\rollup-android-arm-eabi'
+183 silly reify ]
+184 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@esbuild\win32-ia32
+185 silly reify mark deleted [ 'D:\\cursorprogream\\frontend\\node_modules\\@esbuild\\win32-ia32' ]
+186 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@esbuild\win32-arm64
+187 silly reify mark deleted [ 'D:\\cursorprogream\\frontend\\node_modules\\@esbuild\\win32-arm64' ]
+188 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@esbuild\sunos-x64
+189 silly reify mark deleted [ 'D:\\cursorprogream\\frontend\\node_modules\\@esbuild\\sunos-x64' ]
+190 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@esbuild\openbsd-x64
+191 silly reify mark deleted [ 'D:\\cursorprogream\\frontend\\node_modules\\@esbuild\\openbsd-x64' ]
+192 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@esbuild\netbsd-x64
+193 silly reify mark deleted [ 'D:\\cursorprogream\\frontend\\node_modules\\@esbuild\\netbsd-x64' ]
+194 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@esbuild\linux-x64
+195 silly reify mark deleted [ 'D:\\cursorprogream\\frontend\\node_modules\\@esbuild\\linux-x64' ]
+196 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@esbuild\linux-s390x
+197 silly reify mark deleted [ 'D:\\cursorprogream\\frontend\\node_modules\\@esbuild\\linux-s390x' ]
+198 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@esbuild\linux-riscv64
+199 silly reify mark deleted [
+199 silly reify   'D:\\cursorprogream\\frontend\\node_modules\\@esbuild\\linux-riscv64'
+199 silly reify ]
+200 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@esbuild\linux-ppc64
+201 silly reify mark deleted [ 'D:\\cursorprogream\\frontend\\node_modules\\@esbuild\\linux-ppc64' ]
+202 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@esbuild\linux-mips64el
+203 silly reify mark deleted [
+203 silly reify   'D:\\cursorprogream\\frontend\\node_modules\\@esbuild\\linux-mips64el'
+203 silly reify ]
+204 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@esbuild\linux-loong64
+205 silly reify mark deleted [
+205 silly reify   'D:\\cursorprogream\\frontend\\node_modules\\@esbuild\\linux-loong64'
+205 silly reify ]
+206 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@esbuild\linux-ia32
+207 silly reify mark deleted [ 'D:\\cursorprogream\\frontend\\node_modules\\@esbuild\\linux-ia32' ]
+208 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@esbuild\linux-arm64
+209 silly reify mark deleted [ 'D:\\cursorprogream\\frontend\\node_modules\\@esbuild\\linux-arm64' ]
+210 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@esbuild\linux-arm
+211 silly reify mark deleted [ 'D:\\cursorprogream\\frontend\\node_modules\\@esbuild\\linux-arm' ]
+212 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@esbuild\freebsd-x64
+213 silly reify mark deleted [ 'D:\\cursorprogream\\frontend\\node_modules\\@esbuild\\freebsd-x64' ]
+214 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@esbuild\freebsd-arm64
+215 silly reify mark deleted [
+215 silly reify   'D:\\cursorprogream\\frontend\\node_modules\\@esbuild\\freebsd-arm64'
+215 silly reify ]
+216 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@esbuild\darwin-x64
+217 silly reify mark deleted [ 'D:\\cursorprogream\\frontend\\node_modules\\@esbuild\\darwin-x64' ]
+218 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@esbuild\darwin-arm64
+219 silly reify mark deleted [
+219 silly reify   'D:\\cursorprogream\\frontend\\node_modules\\@esbuild\\darwin-arm64'
+219 silly reify ]
+220 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@esbuild\android-x64
+221 silly reify mark deleted [ 'D:\\cursorprogream\\frontend\\node_modules\\@esbuild\\android-x64' ]
+222 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@esbuild\android-arm64
+223 silly reify mark deleted [
+223 silly reify   'D:\\cursorprogream\\frontend\\node_modules\\@esbuild\\android-arm64'
+223 silly reify ]
+224 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@esbuild\android-arm
+225 silly reify mark deleted [ 'D:\\cursorprogream\\frontend\\node_modules\\@esbuild\\android-arm' ]
+226 verbose reify failed optional dependency D:\cursorprogream\frontend\node_modules\@esbuild\aix-ppc64
+227 silly reify mark deleted [ 'D:\\cursorprogream\\frontend\\node_modules\\@esbuild\\aix-ppc64' ]
+228 silly tarball no local data for proxy-from-env@https://registry.npmmirror.com/proxy-from-env/-/proxy-from-env-1.1.0.tgz. Extracting by manifest.
+229 silly tarball no local data for axios@https://registry.npmmirror.com/axios/-/axios-1.13.6.tgz. Extracting by manifest.
+230 silly tarball no local data for follow-redirects@https://registry.npmmirror.com/follow-redirects/-/follow-redirects-1.15.11.tgz. Extracting by manifest.
+231 http fetch POST 404 https://registry.npmmirror.com/-/npm/v1/security/advisories/bulk 50ms
+232 silly audit bulk request failed [object Object]
+233 http fetch POST 404 https://registry.npmmirror.com/-/npm/v1/security/audits/quick 15ms
+234 verbose audit error HttpErrorGeneral: 404 Not Found - POST https://registry.npmmirror.com/-/npm/v1/security/audits/quick - [NOT_IMPLEMENTED] /-/npm/v1/security/* not implemented yet
+234 verbose audit error     at D:\develop\nodejs\node_modules\npm\node_modules\npm-registry-fetch\lib\check-response.js:95:15
+234 verbose audit error     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+234 verbose audit error     at async [getReport] (D:\develop\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\audit-report.js:336:21)
+234 verbose audit error     at async AuditReport.run (D:\develop\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\audit-report.js:106:19) {
+234 verbose audit error   headers: [Object: null prototype] {
+234 verbose audit error     server: [ 'Tengine' ],
+234 verbose audit error     date: [ 'Fri, 27 Mar 2026 02:33:23 GMT' ],
+234 verbose audit error     'content-type': [ 'application/json' ],
+234 verbose audit error     'transfer-encoding': [ 'chunked' ],
+234 verbose audit error     connection: [ 'keep-alive' ],
+234 verbose audit error     'strict-transport-security': [ 'max-age=5184000' ],
+234 verbose audit error     via: [ 'kunlun2.cn6935[,404666]' ],
+234 verbose audit error     'timing-allow-origin': [ '*' ],
+234 verbose audit error     eagleid: [ '7a9c851617745788034264051e' ],
+234 verbose audit error     'x-fetch-attempts': [ '1' ]
+234 verbose audit error   },
+234 verbose audit error   statusCode: 404,
+234 verbose audit error   code: 'E404',
+234 verbose audit error   method: 'POST',
+234 verbose audit error   uri: 'https://registry.npmmirror.com/-/npm/v1/security/audits/quick',
+234 verbose audit error   body: {
+234 verbose audit error     error: '[NOT_IMPLEMENTED] /-/npm/v1/security/* not implemented yet'
+234 verbose audit error   },
+234 verbose audit error   pkgid: undefined
+234 verbose audit error }
+235 silly audit error [object Object]
+236 silly audit report null
+237 http fetch GET 200 https://cdn.npmmirror.com/packages/follow-redirects/1.15.11/follow-redirects-1.15.11.tgz 193ms (cache miss)
+238 http fetch GET 200 https://cdn.npmmirror.com/packages/proxy-from-env/1.1.0/proxy-from-env-1.1.0.tgz 247ms (cache miss)
+239 http fetch GET 200 https://cdn.npmmirror.com/packages/axios/1.13.6/axios-1.13.6.tgz 364ms (cache miss)
+240 silly ADD node_modules/mime-db
+241 silly ADD node_modules/dunder-proto
+242 silly ADD node_modules/math-intrinsics
+243 silly ADD node_modules/has-symbols
+244 silly ADD node_modules/gopd
+245 silly ADD node_modules/get-proto
+246 silly ADD node_modules/function-bind
+247 silly ADD node_modules/es-object-atoms
+248 silly ADD node_modules/es-define-property
+249 silly ADD node_modules/call-bind-apply-helpers
+250 silly ADD node_modules/has-tostringtag
+251 silly ADD node_modules/get-intrinsic
+252 silly ADD node_modules/es-errors
+253 silly ADD node_modules/delayed-stream
+254 silly ADD node_modules/mime-types
+255 silly ADD node_modules/hasown
+256 silly ADD node_modules/es-set-tostringtag
+257 silly ADD node_modules/combined-stream
+258 silly ADD node_modules/asynckit
+259 silly ADD node_modules/proxy-from-env
+260 silly ADD node_modules/form-data
+261 silly ADD node_modules/follow-redirects
+262 silly ADD node_modules/axios
+263 silly ADD
+264 silly ADD
+265 silly ADD
+266 silly ADD
+267 silly ADD
+268 silly ADD
+269 silly ADD
+270 silly ADD
+271 silly ADD
+272 silly ADD
+273 silly ADD
+274 silly ADD
+275 silly ADD
+276 silly ADD
+277 silly ADD
+278 silly ADD
+279 silly ADD
+280 silly ADD
+281 silly ADD
+282 silly ADD
+283 silly ADD
+284 silly ADD
+285 silly ADD
+286 silly ADD
+287 silly ADD
+288 silly ADD
+289 silly ADD
+290 silly ADD
+291 silly ADD
+292 silly ADD
+293 silly ADD
+294 silly ADD
+295 silly ADD
+296 silly ADD
+297 silly ADD
+298 silly ADD
+299 silly ADD
+300 silly ADD
+301 silly ADD
+302 silly ADD
+303 silly ADD
+304 silly ADD
+305 silly ADD
+306 silly ADD
+307 silly ADD
+308 silly ADD
+309 verbose cwd D:\cursorprogream\frontend
+310 verbose os Windows_NT 10.0.26100
+311 verbose node v20.16.0
+312 verbose npm  v10.8.1
+313 verbose exit 0
+314 info ok

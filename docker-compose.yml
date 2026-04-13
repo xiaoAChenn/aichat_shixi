@@ -1,0 +1,42 @@
+services:
+  mongo:
+    image: mongo:7
+    container_name: ai_chat_mongo
+    restart: unless-stopped
+    volumes:
+      - mongo_data:/data/db
+    ports:
+      - "27017:27017"
+
+  backend:
+    build: ./backend
+    container_name: ai_chat_backend
+    restart: unless-stopped
+    environment:
+      PORT: "4000"
+      MONGODB_URI: "mongodb://mongo:27017/ai_chat"
+      OPENAI_API_KEY: "${OPENAI_API_KEY}"
+      OPENAI_BASE_URL: "${OPENAI_BASE_URL:-}"
+      OPENAI_MODEL: "${OPENAI_MODEL:-gpt-4o-mini}"
+      OPENAI_SYSTEM_PROMPT: "${OPENAI_SYSTEM_PROMPT:-You are a helpful assistant.}"
+      JWT_SECRET: "${JWT_SECRET}"
+      JWT_EXPIRES_IN: "${JWT_EXPIRES_IN:-7d}"
+      ADMIN_EMAILS: "${ADMIN_EMAILS:-}"
+      CORS_ORIGIN: "*"
+    depends_on:
+      - mongo
+    ports:
+      - "8081:4000"
+
+  frontend:
+    build: ./frontend
+    container_name: ai_chat_frontend
+    restart: unless-stopped
+    depends_on:
+      - backend
+    ports:
+      - "8080:80"
+
+volumes:
+  mongo_data:
+
